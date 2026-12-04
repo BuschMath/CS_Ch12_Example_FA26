@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="CS_Ch12_Example_FA26/CS_Ch12_Example_FA26.vcxproj" Id="0036c894-a116-499a-b413-e3f89ceb55d7" />
+</Solution>
